@@ -1,0 +1,15 @@
+{
+    "name": "hello/phpmvc",
+    "autoload": {
+        "psr-4": {
+            "app\\": "./"
+        }
+    },
+    "authors": [
+        {
+            "name": "thanhtu0910",
+            "email": "tuantu091005@gmail.com"
+        }
+    ],
+    "require": {}
+}
